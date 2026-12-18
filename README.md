@@ -1,15 +1,35 @@
-# Ethics project concept prototypes
+# The Cost of Convenience
 
-Two independent static websites in one GitHub Pages repository.
+Basketfield is a fictional online retailer and interactive ethics project about consumer autonomy, justice, commercial incentives and engineering responsibility.
 
-- [`privacy/`](privacy/): **The Price of Convenience**, Basketfield privacy simulation (V5). Includes a real-photography storefront, simulated cookie controls, customer profiling reveal, dark internal data scientist console, and final receipt.
-- [`hiring/`](hiring/): **The Perfect Candidate**, original hiring-scoring concept (unchanged).
-- [`index.html`](index.html): simple launcher with one link to each prototype.
+## Experience
 
-## Publish
+- `index.html`: project overview and entry points.
+- `privacy/`: guided storefront, data trail, product-team decisions and session report.
+- `cases/`: seven ethical dilemmas with choice-specific consequences and an evolving information lifecycle.
+- `analysis/`: central ethical argument and supporting references.
 
-Upload the repository contents to a GitHub repository, then configure **Settings → Pages → Deploy from a branch → main → /(root)**. The home page will be `https://USERNAME.github.io/REPOSITORY/` and individual links `/privacy/` and `/hiring/`.
+The storefront report links to the cases with optional boolean-only context stored temporarily in sessionStorage. Cases remain independently accessible and consume that context once. No backend is required. Product photographs may load from Unsplash.
 
-The Basketfield demo currently loads real photos from Unsplash, with attribution in [PHOTO_SOURCES.md](PHOTO_SOURCES.md). To avoid third-party image requests before publishing, run `python3 download_photos.py` on your own computer with internet access, then commit the `privacy/assets/` folder along with the updated HTML. This is recommended for an actual privacy-themed presentation.
+## Instructor review
 
-No AI-generated merchandise images are used. Pricing and storefront branding are fictional. There is no backend and visitor choices remain in the browser tab. External photo requests are disclosed in the site until localized.
+Open the overview, try the storefront or any individual case, and read the analysis page. Each case exposes its ethical analysis without requiring a decision. Individual written reflections are separate submissions.
+
+## Scope
+
+All profiles, prices and outcomes are fictional. The simulation uses deterministic rules, not a trained model or empirical participant data. The earlier hiring prototype is retained in the repository but is not part of the final project.
+
+## Local preview
+
+Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`.
+
+## Acceptance checks
+
+- Complete the storefront with different consent choices and follow the session report link.
+- Confirm the scenario context reflects those choices without exposing actual attribute values.
+- Open cases directly in a fresh tab; verify undecided policies are labeled.
+- Change earlier decisions and inspect later lifecycle context; reset clears the decision record.
+- Read every case without playing; verify all three alternatives are available.
+- Check keyboard navigation, narrow screens, links, and the analysis page.
+
+These are manual acceptance criteria, not a claim that browser tests have passed.
