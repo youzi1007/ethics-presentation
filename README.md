@@ -5,15 +5,15 @@ Basketfield is a fictional online retailer and interactive ethics project about 
 ## Experience
 
 - `index.html`: project overview and entry points.
-- `privacy/`: guided storefront, data trail, product-team decisions and session report.
+- `privacy/`: three-round guided storefront, data trail, product-team decisions and session report.
 - `cases/`: seven ethical dilemmas with choice-specific consequences and an evolving information lifecycle.
 - `analysis/`: central ethical argument and supporting references.
 
-The storefront report links to the cases with optional boolean-only context stored temporarily in sessionStorage. Cases remain independently accessible and consume that context once. No backend is required. Product photographs may load from Unsplash.
+The storefront report links to the cases with optional boolean-only context stored temporarily in sessionStorage. Cases remain independently accessible and consume that context once. No backend is required. All 38 catalog photographs are served locally. See `privacy/PHOTO_SOURCES.json` and the storefront’s photo credits for source and attribution information.
 
 ## Instructor review
 
-Open the overview, try the storefront or any individual case, and read the analysis page. Each case exposes its ethical analysis without requiring a decision. Individual written reflections are separate submissions.
+For a quick review, read the analysis and compare the alternatives in any individual case. The full storefront journey is optional and requires no real-world waiting or participant study. Each case exposes its ethical analysis without requiring a decision. Individual written reflections are separate submissions.
 
 ## Scope
 
