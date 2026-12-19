@@ -1,0 +1,382 @@
+[
+  {
+    "id": "tote",
+    "product": "Canvas weekend bag",
+    "url": "assets/products/tote.webp",
+    "source": "https://unsplash.com/photos/beige-tote-bag-N9BYrQ1b78k",
+    "author": "Yue Iris",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Beige canvas bag"
+  },
+  {
+    "id": "lamp",
+    "product": "Vintage table lamp",
+    "url": "assets/products/lamp.webp",
+    "source": "https://unsplash.com/photos/a-lamp-that-is-on-top-of-a-table-SbGLQAtv8Gk",
+    "author": "Vladislav Glukhotko",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Vintage lamp on a table"
+  },
+  {
+    "id": "mug",
+    "product": "Stoneware morning cup",
+    "url": "assets/products/mug.webp",
+    "source": "https://unsplash.com/photos/tea-filled-white-ceramic-mug-on-white-ceramic-saucer-dPkn4562j3E",
+    "author": "Sixteen Miles Out",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Ceramic mug with tea"
+  },
+  {
+    "id": "audio",
+    "product": "Studio headphones",
+    "url": "assets/products/audio.webp",
+    "source": "https://unsplash.com/photos/a-close-up-of-a-pair-of-headphones-o1tTNjA-6V0",
+    "author": "Caleb Wright",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Real headphones close up"
+  },
+  {
+    "id": "book",
+    "product": "Notebook & writing set",
+    "url": "assets/products/book.webp",
+    "source": "https://unsplash.com/photos/notebook-and-writing-supplies-on-wooden-surface-cGGCg7quYn0",
+    "author": "Kelly Sikkema",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Notebook and writing supplies on a wooden surface"
+  },
+  {
+    "id": "shoe",
+    "product": "Everyday sneakers",
+    "url": "assets/products/shoe.webp",
+    "source": "https://unsplash.com/photos/a-pair-of-running-shoes-on-a-white-background-W_uDEmTq0po",
+    "author": "mostafa mahmoudi",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Pair of sneakers on white"
+  },
+  {
+    "id": "extra0",
+    "product": "Electric kettle",
+    "url": "assets/products/extra0.webp",
+    "source": "https://unsplash.com/photos/keyZ3wEeReI",
+    "author": "Niko Caelis",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "White electric kettle on kitchen counter"
+  },
+  {
+    "id": "extra1",
+    "product": "Cotton throw",
+    "url": "assets/products/extra1.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Grey_knitted_blanket.jpg",
+    "author": "Hannah Clover",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Folded knitted throw blanket"
+  },
+  {
+    "id": "extra2",
+    "product": "Desk fan",
+    "url": "assets/products/extra2.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Desk_fan_by_Muji.jpg",
+    "author": "H.R. Tsua",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Small white desk fan"
+  },
+  {
+    "id": "extra3",
+    "product": "Glass food containers",
+    "url": "assets/products/extra3.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_food_storage_container_with_Easy_Find_Lids.jpg",
+    "author": "Rubbermaid Products",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Stacked glass food storage containers with red lids"
+  },
+  {
+    "id": "extra4",
+    "product": "Coffee grinder",
+    "url": "assets/products/extra4.webp",
+    "source": "https://unsplash.com/photos/LK6aUe8wC_Y",
+    "author": "User_Pascal",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Coffee brewing setup with hand grinder"
+  },
+  {
+    "id": "extra5",
+    "product": "Digital kitchen scale",
+    "url": "assets/products/extra5.webp",
+    "source": "https://unsplash.com/photos/brown-sugar-measured-on-a-digital-scale-zfom3V5vnhg",
+    "author": "Arwen",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Brown sugar measured on a digital scale"
+  },
+  {
+    "id": "extra6",
+    "product": "Water filter pitcher",
+    "url": "assets/products/extra6.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Brita_water_pitcher.png",
+    "author": "Based5290",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Clear water filter pitcher with white lid"
+  },
+  {
+    "id": "extra7",
+    "product": "Reading light",
+    "url": "assets/products/extra7.webp",
+    "source": "https://unsplash.com/photos/Qxv8wePQcX8",
+    "author": "CHUTTERSNAP",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "White reading lamp"
+  },
+  {
+    "id": "extra8",
+    "product": "Carry-on suitcase",
+    "url": "assets/products/extra8.webp",
+    "source": "https://unsplash.com/photos/cDTKjvIJ-Ic",
+    "author": "Evgeniy Beloshytskiy",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Open suitcase in a room"
+  },
+  {
+    "id": "extra9",
+    "product": "Travel backpack",
+    "url": "assets/products/extra9.webp",
+    "source": "https://unsplash.com/photos/black-and-brown-backpack-on-white-textile-1Frndjy7tkM",
+    "author": "Wiser by the Mile",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "black and brown backpack on white textile"
+  },
+  {
+    "id": "extra10",
+    "product": "Packing cubes",
+    "url": "assets/products/extra10.webp",
+    "source": "https://www.pexels.com/photo/unrecognizable-person-packing-clothes-9185880/",
+    "author": "Timur Weber",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "alt": "Black zippered packing cubes in use beside a suitcase"
+  },
+  {
+    "id": "extra11",
+    "product": "Travel adapter",
+    "url": "assets/products/extra11.webp",
+    "source": "https://unsplash.com/photos/ZUabNmumOcA",
+    "author": "Steve A Johnson",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "White travel adapter"
+  },
+  {
+    "id": "extra12",
+    "product": "Insulated bottle",
+    "url": "assets/products/extra12.webp",
+    "source": "https://unsplash.com/photos/stainless-steel-thermos-on-autumn-leaves-500n5RY3Psk",
+    "author": "An Shved",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "A stainless steel thermos on a grassy lawn covered in fallen autumn leaves"
+  },
+  {
+    "id": "extra13",
+    "product": "Neck pillow",
+    "url": "assets/products/extra13.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Panda_shaped_neck_pillow.JPG",
+    "author": "Teemeah",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Panda-shaped neck pillow"
+  },
+  {
+    "id": "extra14",
+    "product": "Luggage tag",
+    "url": "assets/products/extra14.webp",
+    "source": "https://www.pexels.com/photo/close-up-of-leather-belts-20364516/",
+    "author": "Merve Çetin",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "alt": "Leather bag tags with monograms"
+  },
+  {
+    "id": "extra15",
+    "product": "Compact umbrella",
+    "url": "assets/products/extra15.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Folding_umbrella_01.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Folded compact umbrella and matching sleeve"
+  },
+  {
+    "id": "extra16",
+    "product": "Wireless earbuds",
+    "url": "assets/products/extra16.webp",
+    "source": "https://unsplash.com/photos/white-wireless-earbuds-in-an-open-charging-case-Lq_hFffbAeM",
+    "author": "Ali Kanjarawi",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "White wireless earbuds in an open charging case"
+  },
+  {
+    "id": "extra17",
+    "product": "USB-C charger",
+    "url": "assets/products/extra17.webp",
+    "source": "https://unsplash.com/photos/yUu1bgbTJ00",
+    "author": "Phước Sang",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "USB-C charger"
+  },
+  {
+    "id": "extra18",
+    "product": "Bluetooth speaker",
+    "url": "assets/products/extra18.webp",
+    "source": "https://unsplash.com/photos/portable-speaker-on-white-surface-TGlwUoFhkik",
+    "author": "Niko Caelis",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "A small beige portable speaker with a fabric cover on a white surface"
+  },
+  {
+    "id": "extra19",
+    "product": "Portable power bank",
+    "url": "assets/products/extra19.webp",
+    "source": "https://unsplash.com/photos/qQYS_ifJiGQ",
+    "author": "I'M ZION",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Black power bank on desk"
+  },
+  {
+    "id": "extra20",
+    "product": "Wireless mouse",
+    "url": "assets/products/extra20.webp",
+    "source": "https://unsplash.com/photos/g3D1s6FQYfU",
+    "author": "Kolby Milton",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Wireless mouse and keyboard"
+  },
+  {
+    "id": "extra21",
+    "product": "Webcam",
+    "url": "assets/products/extra21.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:P059054-749243.jpg",
+    "author": "European Commission / Bogdan Hoyaux",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "alt": "Webcam mounted on monitor"
+  },
+  {
+    "id": "extra22",
+    "product": "Mechanical keyboard",
+    "url": "assets/products/extra22.webp",
+    "source": "https://unsplash.com/photos/close-up-of-a-mechanical-keyboard-with-grey-keycaps-q_GUQgitIDs",
+    "author": "Far Chinberdiev",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Close-up of a mechanical keyboard with grey keycaps"
+  },
+  {
+    "id": "extra23",
+    "product": "USB-C hub",
+    "url": "assets/products/extra23.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:USB_C_Hub.png",
+    "author": "Dieter1968",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Black USB-C multiport hub"
+  },
+  {
+    "id": "extra24",
+    "product": "Weekly planner",
+    "url": "assets/products/extra24.webp",
+    "source": "https://www.pexels.com/photo/pen-on-open-planner-6446318/",
+    "author": "Mike Murray",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "alt": "Open weekly planner and pen"
+  },
+  {
+    "id": "extra25",
+    "product": "Desk organizer",
+    "url": "assets/products/extra25.webp",
+    "source": "https://unsplash.com/photos/61aSd51F1Y4",
+    "author": "Alex de Koning",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Desk pen organizer"
+  },
+  {
+    "id": "extra26",
+    "product": "Gel pen set",
+    "url": "assets/products/extra26.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gel_pen.jpg",
+    "author": "Akshaya govindasamy",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Blue gel pen, representative of the set"
+  },
+  {
+    "id": "extra27",
+    "product": "Laptop stand",
+    "url": "assets/products/extra27.webp",
+    "source": "https://unsplash.com/photos/laptop-with-keyboard-and-mouse-ibrN7B5fVdc",
+    "author": "Abyan Suudi",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "A laptop on a stand with a wireless keyboard and mouse on a desk"
+  },
+  {
+    "id": "extra28",
+    "product": "Document folder",
+    "url": "assets/products/extra28.webp",
+    "source": "https://unsplash.com/photos/red-file-folders-are-neatly-arranged-on-a-shelf-SiJt15u6Yw4",
+    "author": "Zulfugar Karimov",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Red file folders are neatly arranged on a shelf"
+  },
+  {
+    "id": "extra29",
+    "product": "Desk mat",
+    "url": "assets/products/extra29.webp",
+    "source": "https://unsplash.com/photos/mechanical-keyboard-glasses-and-mouse-on-a-beige-desk-mat-VuxOlb5GjCk",
+    "author": "Alex de Koning",
+    "license": "Unsplash License",
+    "license_url": "https://unsplash.com/license",
+    "alt": "Mechanical keyboard, glasses, and mouse on a beige desk mat"
+  },
+  {
+    "id": "extra30",
+    "product": "Index cards",
+    "url": "assets/products/extra30.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Index_cards.jpg",
+    "author": "Goatid",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Packaged index cards"
+  },
+  {
+    "id": "extra31",
+    "product": "Monitor riser",
+    "url": "assets/products/extra31.webp",
+    "source": "https://www.pexels.com/photo/computer-monitor-and-keyboard-on-a-desk-13620267/",
+    "author": "Pramod Tiwari",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "alt": "White monitor riser shelf on a desk"
+  }
+]
